@@ -170,12 +170,6 @@ function App() {
             </ul>
           </div>
 
-          <div className="info-card pink-card">
-            <div className="info-icon">💻</div>
-            <h3>Focus</h3>
-            <p>Software Development</p>
-          </div>
-
         </div>
       </section>
 
