@@ -109,101 +109,71 @@ function App() {
             <p>BCA Graduate</p>
           </div>
 
-          <div className="info-card blue-card">
-            <div className="info-icon">🤖</div>
-            <h3>Specialization</h3>
-            <p>AI / ML & Python</p>
+          <div id="certificates" className="info-card blue-card">
+            <div className="info-icon">📜</div>
+            <h3>Certificates</h3>
+            <ul className="certificates-list">
+              <li>
+                <a
+                  href="/certificates/ai-powered-software-design.jpg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  AI-Powered Software & System Design
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/certificates/ai-prompting-for-everyone.png"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  AI Prompting for Everyone
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/certificates/generative-ai.jpg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Generative AI
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/certificates/introduction-generative-ai.jpg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Introduction to Generative AI
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/certificates/team-software-engineering-ai.jpg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Team Software Engineering with AI
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/certificates/tensorflow-developer-professional-certificate.png"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  TensorFlow Developer Professional Certificate
+                </a>
+              </li>
+            </ul>
           </div>
 
           <div className="info-card pink-card">
             <div className="info-icon">💻</div>
             <h3>Focus</h3>
             <p>Software Development</p>
-          </div>
-
-        </div>
-      </section>
-
-      <section id="skills" className="skills section">
-
-        <p className="section-label">MY SKILLS</p>
-
-        <h2 className="section-title">
-          Technologies I <span>Work With</span>
-        </h2>
-
-        <div className="skills-grid">
-
-          <div className="skill-card">
-            <div className="skill-icon">🐍</div>
-            <h3>Python</h3>
-            <p>Programming & Development</p>
-          </div>
-
-          <div className="skill-card">
-            <div className="skill-icon">🤖</div>
-            <h3>Artificial Intelligence</h3>
-            <p>AI Applications</p>
-          </div>
-
-          <div className="skill-card">
-            <div className="skill-icon">🧠</div>
-            <h3>Machine Learning</h3>
-            <p>ML Models & Prediction</p>
-          </div>
-
-          <div className="skill-card">
-            <div className="skill-icon">✨</div>
-            <h3>Prompt Engineering</h3>
-            <p>Generative AI & LLMs</p>
-          </div>
-
-          <div className="skill-card">
-            <div className="skill-icon">🌐</div>
-            <h3>HTML & CSS</h3>
-            <p>Frontend Development</p>
-          </div>
-
-          <div className="skill-card">
-            <div className="skill-icon">⚡</div>
-            <h3>JavaScript</h3>
-            <p>Web Development</p>
-          </div>
-
-          <div className="skill-card">
-            <div className="skill-icon">⚛️</div>
-            <h3>React.js</h3>
-            <p>Frontend Applications</p>
-          </div>
-
-          <div className="skill-card">
-            <div className="skill-icon">🔥</div>
-            <h3>Flask</h3>
-            <p>Python Web Framework</p>
-          </div>
-
-          <div className="skill-card">
-            <div className="skill-icon">🗄️</div>
-            <h3>MySQL</h3>
-            <p>Database Management</p>
-          </div>
-
-          <div className="skill-card">
-            <div className="skill-icon">🍃</div>
-            <h3>MongoDB</h3>
-            <p>NoSQL Database</p>
-          </div>
-
-          <div className="skill-card">
-            <div className="skill-icon">🐙</div>
-            <h3>Git & GitHub</h3>
-            <p>Version Control</p>
-          </div>
-
-          <div className="skill-card">
-            <div className="skill-icon">💻</div>
-            <h3>C / C++</h3>
-            <p>Programming Fundamentals</p>
           </div>
 
         </div>
@@ -304,98 +274,86 @@ function App() {
         </div>
       </section>
 
-      <section id="certificates" className="certificates section">
+      <section id="skills" className="skills section">
 
-        <p className="section-label">CERTIFICATES</p>
+        <p className="section-label">MY SKILLS</p>
 
         <h2 className="section-title">
-          My <span>Certifications</span>
+          Technologies I <span>Work With</span>
         </h2>
 
-        <div className="certificates-grid">
+        <div className="skills-grid">
 
-          <div className="certificate-card">
-            <h3>AI-Powered Software & System Design</h3>
-            <p>DeepLearning.AI</p>
-
-            <a
-              href="/certificates/ai-powered-software-design.jpg"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="project-link"
-            >
-              View Certificate →
-            </a>
+          <div className="skill-card">
+            <div className="skill-icon">🐍</div>
+            <h3>Python</h3>
+            <p>Programming & Development</p>
           </div>
 
-          <div className="certificate-card">
-            <h3>AI Prompting for Everyone</h3>
-            <p>DeepLearning.AI</p>
-
-            <a
-              href="/certificates/ai-prompting-for-everyone.png"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="project-link"
-            >
-              View Certificate →
-            </a>
+          <div className="skill-card">
+            <div className="skill-icon">🤖</div>
+            <h3>Artificial Intelligence</h3>
+            <p>AI Applications</p>
           </div>
 
-          <div className="certificate-card">
-            <h3>Generative AI</h3>
-            <p>DeepLearning.AI</p>
-
-            <a
-              href="/certificates/generative-ai.jpg"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="project-link"
-            >
-              View Certificate →
-            </a>
+          <div className="skill-card">
+            <div className="skill-icon">🧠</div>
+            <h3>Machine Learning</h3>
+            <p>ML Models & Prediction</p>
           </div>
 
-          <div className="certificate-card">
-            <h3>Introduction to Generative AI</h3>
-            <p>DeepLearning.AI</p>
-
-            <a
-              href="/certificates/introduction-generative-ai.jpg"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="project-link"
-            >
-              View Certificate →
-            </a>
+          <div className="skill-card">
+            <div className="skill-icon">✨</div>
+            <h3>Prompt Engineering</h3>
+            <p>Generative AI & LLMs</p>
           </div>
 
-          <div className="certificate-card">
-            <h3>Team Software Engineering with AI</h3>
-            <p>DeepLearning.AI</p>
-
-            <a
-              href="/certificates/team-software-engineering-ai.jpg"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="project-link"
-            >
-              View Certificate →
-            </a>
+          <div className="skill-card">
+            <div className="skill-icon">🌐</div>
+            <h3>HTML & CSS</h3>
+            <p>Frontend Development</p>
           </div>
 
-          <div className="certificate-card">
-            <h3>TensorFlow Developer Professional Certificate</h3>
-            <p>DeepLearning.AI</p>
+          <div className="skill-card">
+            <div className="skill-icon">⚡</div>
+            <h3>JavaScript</h3>
+            <p>Web Development</p>
+          </div>
 
-            <a
-              href="/certificates/tensorflow-developer-professional-certificate.png"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="project-link"
-            >
-              View Certificate →
-            </a>
+          <div className="skill-card">
+            <div className="skill-icon">⚛️</div>
+            <h3>React.js</h3>
+            <p>Frontend Applications</p>
+          </div>
+
+          <div className="skill-card">
+            <div className="skill-icon">🔥</div>
+            <h3>Flask</h3>
+            <p>Python Web Framework</p>
+          </div>
+
+          <div className="skill-card">
+            <div className="skill-icon">🗄️</div>
+            <h3>MySQL</h3>
+            <p>Database Management</p>
+          </div>
+
+          <div className="skill-card">
+            <div className="skill-icon">🍃</div>
+            <h3>MongoDB</h3>
+            <p>NoSQL Database</p>
+          </div>
+
+          <div className="skill-card">
+            <div className="skill-icon">🐙</div>
+            <h3>Git & GitHub</h3>
+            <p>Version Control</p>
+          </div>
+
+          <div className="skill-card">
+            <div className="skill-icon">💻</div>
+            <h3>C / C++</h3>
+            <p>Programming Fundamentals</p>
           </div>
 
         </div>
