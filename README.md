@@ -1,16 +1,45 @@
-# React + Vite
+# Komal Teli | Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to my personal developer portfolio! 🚀
 
-Currently, two official plugins are available:
+This portfolio showcases my skills, projects, certifications, and experience as a BCA graduate and aspiring Software Developer.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 👩‍💻 About Me
 
-## React Compiler
+I am a BCA graduate passionate about software development, Python, AI/ML, and building real-world applications.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+- **Frontend:** HTML, CSS, JavaScript, React.js, Tailwind CSS
+- **Backend:** Python, Flask, Django, Node.js, Express.js
+- **Database:** MySQL, MongoDB, SQLite
+- **Tools:** Git, GitHub, VS Code, Postman
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Features
+
+- Modern and responsive portfolio design
+- About Me section
+- Skills and technologies
+- Projects showcase
+- Internship and experience
+- Certifications
+- Contact information
+
+## ⚙️ Run Locally
+
+```bash
+git clone https://github.com/komalteli17/komal-portfolio.git
+cd komal-portfolio
+npm install
+npm run dev
+```
+
+## 🌐 Connect With Me
+
+- **Portfolio:** https://komalteli.com
+- **GitHub:** https://github.com/komalteli17
+- **LinkedIn:** https://linkedin.com/in/komal-teli-147062379/
+
+---
+
+⭐ Thanks for visiting my portfolio!
