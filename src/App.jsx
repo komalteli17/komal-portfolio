@@ -12,9 +12,9 @@ function App() {
         <div className="nav-links">
           <a href="#home">Home</a>
           <a href="#about">About</a>
-          <a href="#skills">Skills</a>
-          <a href="#projects">Projects</a>
           <a href="#certificates">Certificates</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
           <a href="#contact">Contact</a>
         </div>
       </nav>
@@ -28,7 +28,7 @@ function App() {
             Hi, I'm <span>Komal Teli</span>
           </h1>
 
-          <h2>AI, Python & Next.js Developer</h2>
+          <h2>AI, Python & Full-Stack Developer</h2>
 
           <p className="description">
             BCA Graduate passionate about Artificial Intelligence,
@@ -41,7 +41,15 @@ function App() {
               View My Projects
             </a>
 
-            <a href="#contact" className="blue-button">
+            <a
+              href="/Komal-Teli-Resume.pdf"
+              download
+              className="blue-button"
+            >
+              Download Resume
+            </a>
+
+            <a href="#contact" className="pink-button">
               Contact Me
             </a>
           </div>
@@ -75,7 +83,7 @@ function App() {
           </div>
 
           <div className="profile-tag">
-            AI • ML • Python
+            AI • Python • Full-Stack
           </div>
         </div>
       </section>
@@ -85,7 +93,7 @@ function App() {
         <p className="section-label">ABOUT ME</p>
 
         <h2 className="section-title">
-          I'm Komal, an <span>AI, Python & Next.js Developer.</span>
+          I'm Komal, an <span>AI, Python & Full-Stack Developer.</span>
         </h2>
 
         <p className="about-text">
@@ -101,7 +109,7 @@ function App() {
           creating innovative solutions.
         </p>
 
-        <div className="about-cards">
+        <div className="about-cards" style={{ gridTemplateColumns: "1fr" }}>
 
           <div className="info-card pink-card">
             <div className="info-icon">🎓</div>
@@ -109,65 +117,107 @@ function App() {
             <p>BCA Graduate</p>
           </div>
 
-          <div id="certificates" className="info-card blue-card">
-            <div className="info-icon">📜</div>
-            <h3>Certificates</h3>
-            <ul className="certificates-list">
-              <li>
-                <a
-                  href="/certificates/ai-powered-software-design.jpg"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  AI-Powered Software & System Design
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/certificates/ai-prompting-for-everyone.png"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  AI Prompting for Everyone
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/certificates/generative-ai.jpg"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Generative AI
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/certificates/introduction-generative-ai.jpg"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Introduction to Generative AI
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/certificates/team-software-engineering-ai.jpg"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Team Software Engineering with AI
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/certificates/tensorflow-developer-professional-certificate.png"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  TensorFlow Developer Professional Certificate
-                </a>
-              </li>
-            </ul>
+        </div>
+      </section>
+
+      <section id="certificates" className="certificates section">
+
+        <p className="section-label">CERTIFICATES</p>
+
+        <h2 className="section-title">
+          My <span>Certificates</span>
+        </h2>
+
+        <div className="certificates-grid">
+
+          <div className="certificate-card">
+            <div>
+              <h3>AI-Powered Software & System Design</h3>
+              <p>Certificate of completion</p>
+            </div>
+            <a
+              href="/certificates/ai-powered-software-design.jpg"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="project-link"
+            >
+              View Certificate →
+            </a>
+          </div>
+
+          <div className="certificate-card">
+            <div>
+              <h3>AI Prompting for Everyone</h3>
+              <p>Certificate of completion</p>
+            </div>
+            <a
+              href="/certificates/ai-prompting-for-everyone.png"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="project-link"
+            >
+              View Certificate →
+            </a>
+          </div>
+
+          <div className="certificate-card">
+            <div>
+              <h3>Generative AI</h3>
+              <p>Certificate of completion</p>
+            </div>
+            <a
+              href="/certificates/generative-ai.jpg"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="project-link"
+            >
+              View Certificate →
+            </a>
+          </div>
+
+          <div className="certificate-card">
+            <div>
+              <h3>Introduction to Generative AI</h3>
+              <p>Certificate of completion</p>
+            </div>
+            <a
+              href="/certificates/introduction-generative-ai.jpg"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="project-link"
+            >
+              View Certificate →
+            </a>
+          </div>
+
+          <div className="certificate-card">
+            <div>
+              <h3>Team Software Engineering with AI</h3>
+              <p>Certificate of completion</p>
+            </div>
+            <a
+              href="/certificates/team-software-engineering-ai.jpg"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="project-link"
+            >
+              View Certificate →
+            </a>
+          </div>
+
+          <div className="certificate-card">
+            <div>
+              <h3>TensorFlow Developer Professional Certificate</h3>
+              <p>Certificate of completion</p>
+            </div>
+            <a
+              href="/certificates/tensorflow-developer-professional-certificate.png"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="project-link"
+            >
+              View Certificate →
+            </a>
           </div>
 
         </div>
@@ -189,15 +239,15 @@ function App() {
             <h3>HeartGuard AI</h3>
 
             <p>
-              AI-powered heart disease prediction system that uses
-              Machine Learning to analyze health-related data and
-              provide prediction results through a Flask web
-              application.
+              Machine learning model that predicts heart disease from
+              patient health data, served through a Flask web app.
+              Achieved 86.41% accuracy using the KNN algorithm.
             </p>
 
             <div className="tech-tags">
               <span>Python</span>
-              <span>Machine Learning</span>
+              <span>Scikit-learn</span>
+              <span>Pandas</span>
               <span>Flask</span>
             </div>
 
@@ -217,15 +267,16 @@ function App() {
             <h3>CareerPilot AI</h3>
 
             <p>
-              AI-powered resume analyzer designed to analyze
-              resumes and provide useful insights to help improve
-              career opportunities.
+              AI-powered resume analyzer with PDF text extraction,
+              resume scoring and job recommendations, using a local
+              Llama 3.2 model through Ollama.
             </p>
 
             <div className="tech-tags">
               <span>Python</span>
-              <span>AI</span>
               <span>Flask</span>
+              <span>Ollama</span>
+              <span>NLP</span>
             </div>
 
             <a
@@ -241,22 +292,85 @@ function App() {
           <div className="project-card">
             <div className="project-top pink-bg">🌐</div>
 
-            <h3>Language Learning</h3>
+            <h3>Language Learning Platform</h3>
 
             <p>
-              A language learning project designed to help users
-              improve their language skills through an interactive
-              web experience.
+              Full-stack MERN platform for learning English through
+              video-based lessons, with sentence-by-sentence
+              English-to-Marathi translation for better
+              understanding.
             </p>
 
             <div className="tech-tags">
-              <span>HTML</span>
-              <span>CSS</span>
-              <span>JavaScript</span>
+              <span>React</span>
+              <span>Node.js</span>
+              <span>Express</span>
+              <span>MongoDB</span>
             </div>
 
             <a
               href="https://github.com/komalteli17/language-learning"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="project-link"
+            >
+              View Project →
+            </a>
+          </div>
+
+          {/* TODO: replace the link below with the real GitHub repo */}
+          <div className="project-card">
+            <div className="project-top blue-bg">🗣️</div>
+
+            <h3>MarathiEduAI</h3>
+
+            <p>
+              AI-powered educational platform for English-to-Marathi
+              translation and dubbing, with features for teachers and
+              students that make learning content accessible to
+              Marathi-speaking learners.
+            </p>
+
+            <div className="tech-tags">
+              <span>React</span>
+              <span>TypeScript</span>
+              <span>Tailwind CSS</span>
+              <span>Node.js</span>
+              <span>MongoDB</span>
+            </div>
+
+            <a
+              href="https://github.com/komalteli17"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="project-link"
+            >
+              View Project →
+            </a>
+          </div>
+
+          {/* TODO: replace the link below with the real GitHub repo */}
+          <div className="project-card">
+            <div className="project-top pink-bg">🧭</div>
+
+            <h3>VisNav</h3>
+
+            <p>
+              Autonomous visual navigation and 3D environment mapping
+              using RGB images and depth maps, with voxel-based
+              mapping and point cloud visualization in Habitat-Sim.
+              (In progress)
+            </p>
+
+            <div className="tech-tags">
+              <span>Python</span>
+              <span>Open3D</span>
+              <span>NumPy</span>
+              <span>Meta Habitat</span>
+            </div>
+
+            <a
+              href="https://github.com/komalteli17"
               target="_blank"
               rel="noopener noreferrer"
               className="project-link"
@@ -303,6 +417,24 @@ function App() {
           </div>
 
           <div className="skill-card">
+            <div className="skill-icon">📊</div>
+            <h3>Pandas</h3>
+            <p>Data Analysis</p>
+          </div>
+
+          <div className="skill-card">
+            <div className="skill-icon">🔢</div>
+            <h3>NumPy</h3>
+            <p>Numerical Computing</p>
+          </div>
+
+          <div className="skill-card">
+            <div className="skill-icon">🔬</div>
+            <h3>Scikit-learn</h3>
+            <p>Machine Learning Library</p>
+          </div>
+
+          <div className="skill-card">
             <div className="skill-icon">🌐</div>
             <h3>HTML & CSS</h3>
             <p>Frontend Development</p>
@@ -321,14 +453,44 @@ function App() {
           </div>
 
           <div className="skill-card">
+            <div className="skill-icon">🔷</div>
+            <h3>TypeScript</h3>
+            <p>Typed JavaScript</p>
+          </div>
+
+          <div className="skill-card">
+            <div className="skill-icon">🎨</div>
+            <h3>Tailwind CSS</h3>
+            <p>Utility-first Styling</p>
+          </div>
+
+          <div className="skill-card">
+            <div className="skill-icon">🟢</div>
+            <h3>Node.js & Express</h3>
+            <p>Backend Development</p>
+          </div>
+
+          <div className="skill-card">
             <div className="skill-icon">🔥</div>
             <h3>Flask</h3>
             <p>Python Web Framework</p>
           </div>
 
           <div className="skill-card">
+            <div className="skill-icon">🎸</div>
+            <h3>Django</h3>
+            <p>Python Web Framework</p>
+          </div>
+
+          <div className="skill-card">
+            <div className="skill-icon">🔌</div>
+            <h3>REST APIs</h3>
+            <p>Backend Integration</p>
+          </div>
+
+          <div className="skill-card">
             <div className="skill-icon">🗄️</div>
-            <h3>MySQL</h3>
+            <h3>SQL & MySQL</h3>
             <p>Database Management</p>
           </div>
 
@@ -369,7 +531,7 @@ function App() {
         <div className="contact-buttons">
 
           <a
-            href="mailto:komalteli17@gmail.com"
+            href="mailto:komalteli496@gmail.com"
             className="pink-button"
           >
             📧 Email
